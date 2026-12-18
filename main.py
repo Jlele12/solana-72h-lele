@@ -22,7 +22,7 @@ sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "ven
 import makefun_bars  # noqa: E402
 
 LOOKBACK_BARS = 24
-REBALANCE_BARS = 12
+REBALANCE_BARS = 6
 TOP_N = 2
 MAX_SLIPPAGE_BPS = 10_000
 
