@@ -23,7 +23,7 @@ import makefun_bars  # noqa: E402
 
 LOOKBACK_BARS = 24
 REBALANCE_BARS = 6
-TOP_N = 3
+TOP_N = 2
 MAX_SLIPPAGE_BPS = 10_000
 
 #: Every symbol's closes by batch seq (None before its first bar), for the trailing return.
