@@ -69,7 +69,8 @@ def buys(state, want):
     even = state.cash // len(coming)
     by_weight = caps["max_weight_bps"] * state.equity // makefun_bars.BPS
     spend = min(even, by_weight)
-    if spend <= 0 or spend < fees["min_notional_quote_units"]:
+    min_notional = int(fees["min_notional_quote_units"])
+    if spend <= 0 or spend < min_notional:
         return []
     return [
         {"side": "buy", "symbol": s, "notional_quote_units": spend, "max_slippage_bps": MAX_SLIPPAGE_BPS}
